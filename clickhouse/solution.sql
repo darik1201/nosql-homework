@@ -31,7 +31,7 @@ LIMIT 5;
 
 -- 4. Запрос: Количество запросов по часам за весь период в логах
 SELECT
-    toStartOfHour(timestamp) AS hour,
+    toHour(timestamp) AS hour,
     count() AS request_count
 FROM server_logs
 GROUP BY hour
